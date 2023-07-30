@@ -13,7 +13,7 @@ steps:
   settings:
     host: 10.0.0.161
     username: root
-    password: bar
+    key: from_secret: pizzakey
     port: 22
-    target: /tmp/a
+    target: /root/ext_blog/public_data/
     source: ./public/
