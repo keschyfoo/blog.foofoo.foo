@@ -6,15 +6,15 @@ steps:
 - name: build
   image: plugins/hugo
   settings:
-    hugo_version: 0.115.0
+    hugo_version: 0.110.0
 
 - name: scp files
   image: appleboy/drone-scp
   settings:
     host: 10.0.0.161
     username: root
-    overwrite: true
-    rm: true
+    #overwrite: true
+    #rm: true
     key:
       from_secret: pizzakey
     target: /root/ext_blog/public_data/
