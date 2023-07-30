@@ -16,6 +16,6 @@ steps:
     host: example.com
     username: root
     port: 22
-    target: /root/ext_blog/public_data/
+    target: /root/ext_blog/public_data
     source: /drone/src/build
     key: from_secret: pizzakey 
