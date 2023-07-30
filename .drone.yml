@@ -11,9 +11,9 @@ steps:
 
 - name: Upload
   image: appleboy/drone-scp
-  host: example.com
+  host: 10.0.0.161
   username: root
   port: 22
-  target: /root/ext_blog/public_data
+  target: /root/ext_blog/public_data/
   source: ./public/
   key: from_secret: pizzakey 
