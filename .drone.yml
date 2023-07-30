@@ -18,4 +18,4 @@ steps:
     key:
       from_secret: pizzakey
     target: /root/ext_blog/public_data/
-    source: ./public/
+    source: ./public/*
