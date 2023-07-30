@@ -2,10 +2,6 @@
 kind: pipeline
 name: default
 
-trigger:
-  branch:
-    - master
-
 - name: build
   image: plugins/hugo
   settings:
