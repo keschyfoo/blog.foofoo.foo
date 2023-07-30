@@ -13,7 +13,7 @@ steps:
   image: appleboy/drone-scp
   host: 10.0.0.161
   username: root
+  key: from_secret: pizzakey
   port: 22
   target: /root/ext_blog/public_data/
   source: ./public/
-  key: from_secret: pizzakey 
