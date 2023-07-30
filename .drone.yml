@@ -8,12 +8,12 @@ steps:
   settings:
     hugo_version: 0.115.0
 
-- name: Upload
-  image: appleboy/drone-scp
-  settings:
-    host: 10.0.0.161
-    username: root
-    key: from_secret: pizzakey
-    port: 22
-    target: /root/ext_blog/public_data/
-    source: ./public/
+- name: scp files
+image: appleboy/drone-scp
+settings:
+  host: example.com
+  username: foo
+  password: bar
+  port: 22
+  target: /var/www/deploy/${DRONE_REPO_OWNER}/${DRONE_REPO_NAME}
+  source: release.tar.gz
