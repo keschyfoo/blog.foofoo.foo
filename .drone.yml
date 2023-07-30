@@ -6,7 +6,7 @@ steps:
 - name: build
   image: plugins/hugo
   settings:
-    hugo_version: 0.110.0
+    hugo_version: 0.115.0
 
     #- name: Upload
     #image: appleboy/drone-scp
