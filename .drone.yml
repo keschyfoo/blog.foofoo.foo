@@ -5,8 +5,8 @@ name: default
 steps:
 - name: build
   image: plugins/hugo
-  #  settings:
-  #  hugo_version: 0.115.4
+    settings:
+    hugo_version: 0.115
   #  validate: true
 
     #- name: Upload
