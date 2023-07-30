@@ -13,9 +13,9 @@ steps:
   settings:
     host: 10.0.0.161
     username: root
-    overwrite: true
     rm: true
     key:
       from_secret: pizzakey
     target: /root/ext_blog/public_data/
     source: public/*
+    strip_components: 1
