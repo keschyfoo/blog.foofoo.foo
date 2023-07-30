@@ -17,4 +17,4 @@ steps:
       from_secret: pizzakey
     port: 22
     target: /root/ext_blog/public_data/
-    source: ./public/
+    source: ./public/.
