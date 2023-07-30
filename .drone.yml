@@ -9,11 +9,11 @@ steps:
     hugo_version: 0.115.0
 
 - name: scp files
-image: appleboy/drone-scp
-settings:
-  host: example.com
-  username: foo
-  password: bar
-  port: 22
-  target: /var/www/deploy/${DRONE_REPO_OWNER}/${DRONE_REPO_NAME}
-  source: release.tar.gz
+  image: appleboy/drone-scp
+  settings:
+    host: example.com
+    username: foo
+    password: bar
+    port: 22
+    target: /var/www/deploy/${DRONE_REPO_OWNER}/${DRONE_REPO_NAME}
+    source: release.tar.gz
