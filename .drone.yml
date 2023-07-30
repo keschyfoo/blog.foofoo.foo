@@ -8,7 +8,6 @@ steps:
   settings:
     hugo_version: 0.115.4
     validate: true
-    output: /drone/src/build
 
 - name: Upload
   image: appleboy/drone-scp
@@ -17,5 +16,5 @@ steps:
     username: root
     port: 22
     target: /root/ext_blog/public_data
-    source: /drone/src/build
+    source: ./public/
     key: from_secret: pizzakey 
