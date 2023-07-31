@@ -72,7 +72,7 @@ disqusShortname = ''
   # Note: image is not rendered if the resource(avatar image) is not found. No error is displayed.
   intro = "tastypizza.cc"
   name = "Kevin F."
-  description = "Just a random collection of thoughts nobody will probably ever see hidden in plain sight of tasty pizza."
+  description = "Just a random collection of thoughts nobody will probably ever see hidden in plain sight of tasty pizza 🍕"
 
 # Allow to override webmanifest options
 [params.webmanifest]
