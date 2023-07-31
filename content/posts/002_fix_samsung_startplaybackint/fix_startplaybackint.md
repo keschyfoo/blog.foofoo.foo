@@ -1,5 +1,5 @@
 ---
-title: 'Fixing the "Start Playback:INT" problem on Samsung Televisions'
+title: 'Fixing the "Start Playback:INT" problem on Samsung TVs'
 date: 2022-01-14T11:01:20+02:00
 description: 'Fixing the "Start Playback:INT" problem on Samsung Televisions after playing around with the hidden service menu'
 tags: [samsung, television, servicemenu]
