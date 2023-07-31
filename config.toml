@@ -53,7 +53,7 @@ disqusShortname = ''
 
 [params]
   sitename = "tastypizza.cc"
-  defaultColor = "dark" # set color mode: dark, light, auto
+  defaultColor = "auto" # set color mode: dark, light, auto
   # Setting it to 'auto' applies the color scheme based on the visitor's device color preference.If you don't specify anything, ignore this parameter, or leave it blank,
   # the default value is set to 'auto'.
   # You can take a look at layouts/index.html for more information.
@@ -72,7 +72,7 @@ disqusShortname = ''
   # Note: image is not rendered if the resource(avatar image) is not found. No error is displayed.
   intro = "tastypizza.cc"
   name = "Kevin F."
-  description = "Just a random collection of thoughts nobody will probably ever see hidden in plain sight of tasty pizza 🍕"
+  description = "Just a random collection of thoughts nobody will probably ever see hidden in plain sight of tasty pizza."
 
 # Allow to override webmanifest options
 [params.webmanifest]
@@ -89,11 +89,7 @@ disqusShortname = ''
 
 [[params.socialIcons]]
 name = "github"
-url = "https://github.com/hugo-sid"
-
-[[params.socialIcons]]
-name = "twitter"
-url = "https://twitter.com"
+url = "https://github.com/kartoffelhumpen"
 
 [[params.socialIcons]]
 name = "Rss"
