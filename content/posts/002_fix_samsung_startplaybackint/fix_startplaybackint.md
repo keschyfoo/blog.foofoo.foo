@@ -3,6 +3,7 @@ title: 'Fixing the "Start Playback:INT" problem on Samsung TVs'
 date: 2022-01-14T11:01:20+02:00
 description: 'Fixing the "Start Playback:INT" problem on Samsung Televisions after playing around with the hidden service menu'
 tags: [samsung, television, servicemenu]
+categories: [Technology]
 draft: false
 ---
 
@@ -12,7 +13,7 @@ After I played around with the [hidden service menu](https://en.alfanotv.com/sma
 ![Samsung TV Remote Fix](../samsungplaybackint.jpg)
 
 ## The solution
-After panicking andi quickly searching the internet for a few minutes I couldn’t find a proper solution for this problem. I tried powering off the TV for 30 minutes but this also didn’t work.
+After panicking and hastly searching the internet for a few minutes I couldn’t find a proper solution for this problem. I tried powering off the TV for 30 minutes but this also didn’t work.
 
 An hour later I finally found the solution on page eight on my google search.
 
