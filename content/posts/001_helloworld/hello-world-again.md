@@ -6,5 +6,7 @@ toc: false
 ---
 Hello World (again),
 
-let's just try this whole blogging and information sharing thing again. This time with a new tasty domain and [Hugo](https://gohugo.io).
+let's just try this whole blogging and information sharing thing again. This time with a new yummy domain and [Hugo](https://gohugo.io).
 Old content from larifari.blog will be merged eventuelly.
+
+Don't expect too much here tho 🤔
