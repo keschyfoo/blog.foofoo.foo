@@ -16,13 +16,28 @@ Thanks to the many included pipeline Plugins building hugo and deploying via rsy
 Here's what my .drone.yml looks like this:
 
 ```
-adad
-fewsdf
-dsf
-sdf
-dsfs
-dfs
-dfs
+---
+kind: pipeline
+name: default
+
+steps:
+- name: Build
+  image: plugins/hugo
+  settings:
+    hugo_version: 0.115.0
+
+- name: Deploy
+  image: drillster/drone-rsync
+  settings:
+    hosts:
+      - <TARGET-HOST>
+    user: root
+    key:
+      from_secret: pizzakey
+    source: ./public/
+    target: <TARGET-PATH>
+    recursive: true
+    delete: true
 ```
 
 Everytime I commit and push changed to my git-repository this website is built automatically and synced to the public directory of my webserver.
