@@ -1,0 +1,2 @@
+User-agent: *
+sitemap: https://tastypizza.cc/sitemap.xml
