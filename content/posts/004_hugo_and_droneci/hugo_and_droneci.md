@@ -1,7 +1,7 @@
 ---
 title: "Hugo and DroneCI Workflow"
 date: 2023-08-01T13:44:32+02:00
-draft: true
+draft: false
 ---
 
 After playing around with Hugo for a bit I realized I'm way to lazy to build, check and deploy my website everytime I change a small detail.
