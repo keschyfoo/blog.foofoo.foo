@@ -1,10 +1,10 @@
 ---
-title: "Hugo and DroneCI Workflow"
+title: "Build and Deploy HUGO using DroneCI"
 date: 2023-08-01T13:44:32+02:00
 draft: false
 ---
 
-After playing around with Hugo for a bit I realized I'm way to lazy to build, check and deploy my website everytime I change a small detail.
+After playing around with (Hugo)[https://gohugo.io) for a bit I realized I'm way to lazy to build, check and deploy my website everytime I change a small detail.
 I'm already using Gitea and DroneCI for a few other projects - so choosing those tools was a nobrainer.
 
 ![Hugo + Gitea + DroneCI](../hugo_drone_gitea.png)
