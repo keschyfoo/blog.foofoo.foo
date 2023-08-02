@@ -6,7 +6,11 @@ author: Hugo Authors
 
 I am a system administrator located in Dresden - originally the ore mountains.
 
-I have a passion for tasty food 🍔, technology-thingies 💻, science-stuff 🚀 and cat-content 🐈.
+I have a passion for:
+* tasty food 🍔
+* technology-thingies 💻
+* science-stuff 🚀 
+* cat-content 🐈
 
 ## Contact
 
