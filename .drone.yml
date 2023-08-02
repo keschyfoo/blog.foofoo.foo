@@ -8,14 +8,27 @@ steps:
   settings:
     hugo_version: 0.115.0
 
-- name: scp files
-  image: appleboy/drone-scp
+#- name: scp files
+#  image: appleboy/drone-scp
+#  settings:
+#    host: 10.0.0.161
+#    username: root
+#    overwrite: true
+#    strip_components: 1
+#    key:
+#      from_secret: pizzakey
+#    target: /root/ext_blog/public_data/
+#    source: public/*
+
+- name: Deploy to Webserver
+  image: drillster/drone-rsync
   settings:
-    host: 10.0.0.161
-    username: root
-    overwrite: true
-    strip_components: 1
+    hosts:
+      - 10.0.0.161
+    user: root
     key:
-      from_secret: pizzakey
+      from_secret: rsync_key
+    source: ./public/
     target: /root/ext_blog/public_data/
-    source: public/*
+    recursive: true
+    delete: true
