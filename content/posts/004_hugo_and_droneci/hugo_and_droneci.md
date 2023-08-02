@@ -10,10 +10,10 @@ I'm already using Gitea and DroneCI for a few other projects - so choosing those
 ![Hugo + Gitea + DroneCI](../hugo_drone_gitea.png)
 
 
-After setting up DroneCI+Gitea and a new repository I just had to create a new '''.drone.yml''' file.
+After [setting up](https://blog.ruanbekker.com/blog/2021/03/09/cicd-with-droneci-and-gitea-using-docker-compose/) DroneCI+Gitea and a new repository I just had to create a new '''.drone.yml''' file to get started.
 Thanks to the many included pipeline Plugins building hugo and deploying via rsync was pretty straight forward.
 
-My .drone.yml looks like this:
+Here's what my .drone.yml looks like this:
 
 ```
 adad
@@ -26,3 +26,6 @@ dfs
 ```
 
 Everytime I commit and push changed to my git-repository this website is built automatically and synced to the public directory of my webserver.
+The secret (ssh private key) the deploy the website is stored in DroneCI aswell.
+
+Adding new content to my blog is now pretty fast, efficiant and also reliable.
