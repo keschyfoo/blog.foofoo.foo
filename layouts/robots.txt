@@ -1,2 +1,4 @@
 User-agent: *
+Disallow: /pages/about/
+# Sitemap
 sitemap: https://tastypizza.cc/sitemap.xml

@@ -4,7 +4,7 @@ description: 'Hugo, the world''s fastest framework for building websites'
 author: Hugo Authors
 ---
 
-I am a system administrator located in Dresden, Germany - originally the ore mountains.
+I am a system administrator located in Dresden, Germany - originally from the ore mountains.
 
 This is my personal blog primarily written in English and German where I discuss various Topics ranging from cat content to [lentil recipes](https://tastypizza.cc/posts/003_erzegbirgischelinsen/erzegbirgischelinsen/).
 
