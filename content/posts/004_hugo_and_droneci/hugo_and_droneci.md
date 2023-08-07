@@ -13,7 +13,7 @@ I'm already using Gitea and DroneCI for a few other projects - so choosing those
 After [setting up](https://blog.ruanbekker.com/blog/2021/03/09/cicd-with-droneci-and-gitea-using-docker-compose/) DroneCI+Gitea and a new repository I just had to create a new ```.drone.yml``` file to get started.
 Thanks to the many included pipeline Plugins building hugo and deploying via rsync was pretty straight forward.
 
-Here's what my .drone.yml looks like this:
+Here's what my ```.drone.yml``` looks like this:
 
 ```
 ---
