@@ -1,7 +1,7 @@
 ---
 title: 'UI Scaling in SimCity2013'
 date: 2023-08-20T11:01:20+02:00
-description: 'Setting the righr UI scaling for Simcity 2013'
+description: 'Setting the right UI scaling for Simcity 2013 in Windows 10 and Windows 11'
 tags: [simcity, ea, ui, scaling]
 categories: [Gaming]
 draft: false
