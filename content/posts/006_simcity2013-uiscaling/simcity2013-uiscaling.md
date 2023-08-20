@@ -17,7 +17,7 @@ Thankfully I was not the first person encountering this issue. I found an old [R
 
 As it turns out changing the UI scaling in Simcity 2013 is quite easy. Here's a solution for Windows 10 and 11:
 
-Just go to the following location: ```C:\Users\<username>\AppData\Roaming\SimCity\Preferences)``` and open the ```Preferences.prop``` file with the editor and something similar.
+Just go to the following location: ```C:\Users\<username>\AppData\Roaming\SimCity\Preferences)``` and open the ```Preferences.prop``` file with the editor or something similar.
 
 There should be line called ```OptionUIZoomLevel 1``` - changing the value to **3** and saving the file should multiply the ingame User Interface to three times the original size, which is pretty much perfect for a 4K/2060p display.
 
