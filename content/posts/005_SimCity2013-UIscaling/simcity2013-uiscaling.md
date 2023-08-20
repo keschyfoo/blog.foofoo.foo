@@ -9,6 +9,9 @@ draft: false
 
 For some reason I had the strange idea of playing [SimCity 2013](https://en.wikipedia.org/wiki/SimCity_(2013_video_game)) today. Unfortunatly the game is not really optimized for modern TV resolutions. The UI and the ingame menu is way too small to enjoy playing the game.
 
+![Samsung TV Remote Fix](../simcity-logo.jpg)
+
+
 ## The solution
 Thankfully I was not the first person encountering this issue. I found an old [Reddit post](https://www.reddit.com/r/SimCity/comments/4toiz4/just_got_simcity_through_origin_access_is_there_a/) from 2016 with someone having the exact same problem.
 
