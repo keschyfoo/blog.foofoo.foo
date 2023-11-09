@@ -4,7 +4,7 @@ date: 2023-08-01T13:44:32+02:00
 draft: false
 ---
 
-After playing around with [Hugo](https://gohugo.io) for a bit I realized I'm way to lazy to build, check and deploy my website everytime I change a small detail.
+After playing around with [Hugo](https://gohugo.io) for a bit I realized I'm way too lazy to build, check and deploy my website everytime I change a small detail.
 I'm already using Gitea and DroneCI for a few other projects - so choosing those tools was a nobrainer.
 
 ![Hugo + Gitea + DroneCI](../hugo_drone_gitea.png)
@@ -40,7 +40,7 @@ steps:
     delete: true
 ```
 
-Everytime I commit and push changed to my git-repository this website is built automatically and synced to the public directory of my webserver.
+Everytime I commit and push changes to my git repository, this website is built automatically and synced to the public directory of my webserver.
 The secret (ssh private key) the deploy the website is stored in DroneCI aswell.
 
 Adding new content to my blog is now pretty fast, efficiant and also reliable.
