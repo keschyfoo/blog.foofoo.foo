@@ -4,7 +4,7 @@ baseURL = 'https://tastypizza.cc/'
 # This is what goes in <html lang="">
 languageCode = 'en-us'
 
-theme = "hugo-blog-awesome"
+theme = ["hugo-blog-awesome", "hugo-shortcode-gallery"]
 
 # This defines how dates are formatted
 defaultContentLanguage = "en-gb"
