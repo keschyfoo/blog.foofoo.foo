@@ -1,5 +1,5 @@
-title = "tastypizzy.cc"
-baseURL = 'https://tastypizza.cc/'
+title = "foofoo.foo"
+baseURL = 'https://foofoo.foo/'
 
 # This is what goes in <html lang="">
 languageCode = 'en-us'
@@ -55,7 +55,7 @@ disqusShortname = ''
     weight = 30
 
 [params]
-  sitename = "tastypizza.cc"
+  sitename = "foofoo.foo"
   defaultColor = "dark" # set color mode: dark, light, auto
   # Setting it to 'auto' applies the color scheme based on the visitor's device color preference.If you don't specify anything, ignore this parameter, or leave it blank,
   # the default value is set to 'auto'.
@@ -73,7 +73,7 @@ disqusShortname = ''
 [params.author]
   avatar = "avatar.jpg" # put the file in assets folder; also ensure that image has same height and width
   # Note: image is not rendered if the resource(avatar image) is not found. No error is displayed.
-  intro = "tastypizza.cc"
+  intro = "foofoo.foo"
   name = "Kevin F."
   description = "Just a random collection of thoughts nobody will probably ever see - hidden in plain sight of tasty pizza."
 
