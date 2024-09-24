@@ -13,6 +13,9 @@ steps:
   settings:
     hugo_version: 0.132.1
     extended: true
+  commands:
+    - apk add libc6-compat libstdc++
+    - /bin/drone-hugo
 
 - name: Deploy
   image: drillster/drone-rsync
