@@ -12,6 +12,7 @@ steps:
   image: plugins/hugo
   settings:
     hugo_version: 0.134.3
+    extended: true
 
 - name: Deploy
   image: drillster/drone-rsync
