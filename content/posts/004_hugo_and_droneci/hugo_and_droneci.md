@@ -43,4 +43,4 @@ steps:
 Everytime I commit and push changes to my git repository, this website is built automatically and synced to the public directory of my webserver.
 The secret (ssh private key) the deploy the website is stored in DroneCI aswell.
 
-Adding new content to my blog is now pretty fast, efficiant and also reliable.
+Adding new content to my blog is now pretty fast, efficient and reliable.
