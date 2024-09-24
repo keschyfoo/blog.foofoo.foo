@@ -21,26 +21,39 @@ kind: pipeline
 name: default
 
 steps:
+- name: Clone submodules
+  image: alpine/git
+  commands:
+  - git submodule update --init --recursive
+
 - name: Build
   image: plugins/hugo
   settings:
-    hugo_version: 0.115.0
+    hugo_version: 0.134.3
+    extended: true
+  commands:
+    - apk add libc6-compat libstdc++ gcompat
+    - ln -s /lib/libc.so.6 /usr/lib/libresolv.so.2
+    - /bin/drone-hugo
 
 - name: Deploy
   image: drillster/drone-rsync
   settings:
     hosts:
-      - <TARGET-HOST>
+      - <TARGET_HOST>
     user: root
     key:
-      from_secret: pizzakey
+      from_secret: <MY_SECRET_KEY>
     source: ./public/
-    target: <TARGET-PATH>
+    target: <TARGET_DIRECTORY on TARGET_HOST>
     recursive: true
     delete: true
+
 ```
 
 Everytime I commit and push changes to my git repository, this website is built automatically and synced to the public directory of my webserver.
 The secret (ssh private key) the deploy the website is stored in DroneCI aswell.
 
 Adding new content to my blog is now pretty fast, efficient and reliable.
+
+**edit 09-2024:** Had to add a few apk-packages and a symlink to make hugo work again with a version > 115
