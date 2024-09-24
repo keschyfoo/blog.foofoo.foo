@@ -1,5 +1,5 @@
 ---
-title: 'Carolameme'
+title: 'Memes zum Einsturz der Carolabrücke'
 date: 2024-09-16T11:01:20+02:00
 description: 'Setting the right UI scaling for Simcity 2013 in Windows 10 and Windows 11'
 tags: [simcity, ea, ui-scaling]
