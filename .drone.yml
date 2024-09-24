@@ -3,6 +3,11 @@ kind: pipeline
 name: default
 
 steps:
+- name: Clone submodules
+  image: alpine/git
+  commands:
+  - git submodule update --init --recursive
+
 - name: Build
   image: plugins/hugo
   settings:
