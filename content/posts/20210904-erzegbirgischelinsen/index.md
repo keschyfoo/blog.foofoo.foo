@@ -9,7 +9,7 @@ draft: false
 
 Ein klassisches Rezept aus dem Miriquidi - Erzgebirgische Linsen süßsauer, Typischerweise wird das Gericht am 24. Dezember (Heiligabend) zubereitet und gegessen. Dazu gibt es meist Bratwurst, Kartoffeln und Sauerkraut.
 
-![Erzgebirgische Linsen süß sauer](../erzgebirgischeLinsensuesssauer.jpg)
+![Erzgebirgische Linsen süß sauer](./erzgebirgischeLinsensuesssauer.jpg)
 
 Wie bei vielen älteren bzw. traditionellen Rezepten existieren unzählige Möglichkeiten zur Zubereitung des Gerichts. Das hier beschriebene Rezept unterscheidet sich dahingehend von vielen anderen darin, dass weder Zwiebel, Möhren oder Kartoffeln im Eintopf zur Verwendung kommen. Dadurch kann es schnell und einfach zubereitet werden, ohne das viele Zutaten benötigt werden.
 
