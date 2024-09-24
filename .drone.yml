@@ -11,7 +11,7 @@ steps:
 - name: Build
   image: plugins/hugo
   settings:
-    hugo_version: 0.132.1
+    hugo_version: 0.134.3
     extended: true
   commands:
     - apk add libc6-compat libstdc++ gcompat
