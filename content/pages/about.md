@@ -1,20 +1,17 @@
 ---
 title: Hi, I'm Kevin.
-description: 'Hugo, the world''s fastest framework for building websites'
+description: 'I am a system administrator located in Dresden, Germany - originally from the ore mountains.'
 author: Hugo Authors
 ---
 
-I am a system administrator located in Dresden, Germany - originally from the ore mountains.
+I am a system administrator located in Dresden, Germany - originally from the Ore Mountains.
 
-This is my personal blog primarily written in English and German where I discuss various Topics ranging from cat content to [lentil recipes](https://tastypizza.cc/posts/003_erzegbirgischelinsen/erzegbirgischelinsen/).
+This is my personal blog primarily written in English and German. Nothing of great interest can be found here. If you're looking for topics ranging from cat content to [lentil recipes](https://foofoo.foo/posts/20210904-erzegbirgischelinsen/) you're in the right place.
 
 I have a passion for:
 * 🍕 tasty food and cooking
 * 📺 technology thingies
 * 🚀 science stuff 
 * 😺 cat content
-
-## Contact
-
-Follow me on [Twitter](https://twitter.com/Keschy186) or say hello in a [Mail](hello@tastypizza.cc)
+* 🖼 funny and unfunny memes
 
