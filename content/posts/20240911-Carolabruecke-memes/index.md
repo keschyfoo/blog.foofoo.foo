@@ -9,7 +9,9 @@ draft: false
 
 Der Einsturz des Brückenzuges C der Carolabrücke in Dresden ereignete sich am 11. September 2024 um 02:58 Uhr.
 
-Da beim Einsturz keine Personen zu Schade gekommen sind ist es, meiner Meinung nach, tragbar die Memes zu Einsturz zu sammeln und hier zu veröffentlichen.
+Da beim Einsturz niemand zu Schaden gekommen ist, halte ich es für vertretbar, die Memes über den Einsturz zu sammeln und hier zu veröffentlichen.
+
+Keines der dargestellten Medien stammt von mir. Die Bilder wurden lediglich von X/Twitter, Reddit und Threads zusammengetragen.
 
 **Aktuell Work in Progress**
 

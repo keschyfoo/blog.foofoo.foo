@@ -74,7 +74,7 @@ disqusShortname = ''
   avatar = "avatar.png" # put the file in assets folder; also ensure that image has same height and width
   # Note: image is not rendered if the resource(avatar image) is not found. No error is displayed.
   intro = "foofoo.foo"
-  name = "Kevin F."
+  name = "foofoo.foo"
   description = "Just a random collection of thoughts nobody will probably ever see. Feel free to look around and try to find something useful."
 
 # Allow to override webmanifest options
