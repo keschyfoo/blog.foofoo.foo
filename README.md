@@ -1,5 +1,7 @@
-# tastypizza.cc
-Deployment for tastypizza.cc
+[![Build Status](http://drone.fritz.box/api/badges/Keschy/blog_foofoo.foo/status.svg)](http://drone.fritz.box/Keschy/blog_foofoo.foo)
+
+# foofoo.foo Blog
+Deployment for foofoo.foo
 
 # Build and Deploy
 Just commit and push your changes. DroneCI will do the Rest
