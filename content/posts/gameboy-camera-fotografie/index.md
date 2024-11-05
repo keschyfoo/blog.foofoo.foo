@@ -1,39 +1,52 @@
 ---
-title: "Gameboy Color Camera Fotografie"
-description: "Informationen zur Gameboy Color Fotografie. Technik, Übertragung und Umwandlung"
+title: "Gameboy Color Camera Photografie"
+description: "Information on Gameboy (Color) photography. Details, Technology, Transfer, Tools and Conversion"
 date: 2024-11-04T06:36:39+09:00
 draft: true
 categories: [Technology, Retro]
-tags: [foto, fotografie, gameboy, retro]
+tags: [foto, photografie, gameboy, retro]
 ---
 
-Einleitung
+A short summary of all the tools, software and features used to create photos with an enhanced GameBoy Camera for the instragram channel gameboycameradresden.
 
 ## Gameboy Color - FPGBC
 
-Das Herzstück des gesamten Setup bildet der Funnyplaying FPGBC. Es handelt sich dabei um eine Neuauflage des Gameboy Colors auf einer FPGA Basis. Es handelt sich also nicht um eine Emulation, sondern um echtes Hardware Playback.
+The Funnyplaying FPGBC forms the heart of the entire setup. This is a new version of the Gameboy Color on an FPGA basis. It is therefore real hardware simulation and not just an emulation.
 
-Das Gerät kann als Selbstbau-Kit oder als fertige Konsole gekauft werden. Ich habe mich für das Kit entschieden, damit ich Gehäuse, Button und Membran-Farbe selbst bestimmen kann.
+The device can be bought as a DIY kit or as a ready-made console. I opted for the kit so that I could choose the housing, button and membrane color myself.
 
-## Gameboy Camera Mod
+XXXXX FPGBA Kit XXXXX
 
-Die originale Gameboy Camera wurde mit Hilfe des Camera+ Mods von 2bittoy ein wenig angepasst. Weder die Technik selbst, noch der Kamerasensor wurden dabei verändert. Es handelt sich weiterhin um die echte Gameboy Camera Cartridge - jedoch mit einigen Features um die Bildqualität etwas zu verbessern.
+The FPGBC is a great value for money as it is nearly fully-compatible with all original Gameboy and GameboyColor Games. It comes with an USB-C port to recharge the 1800mAh battery and even has a backlit IPS panel. The assembly requieres no soldering and is easy enough if you have the right tools.
 
-Die Modifizierung ist ledilich eine Custom-Shell für das Camera-Modul, welche es ermöglicht CS-Objektive zu nutzen. Das Gehäuse wurde 3D gedruckt und das PCB des originalen Camera-Moduls in die neue Shell eingesetzt.
+## Gameboy Camera+ Mod
 
-Vergleichsbild
+Released in 1998, the GameBoy Camera is a playful accessory for the original Game Boy, functioning as a video game, digital camera, and chiptune audio synthesizer all in one. It uses a roughly 1/4" sensor to capture 128×112 pixel images in four shades of gray (2-bit).
+
+The original GameBoy Camera has been slightly enhanced with the help of the Camera+ mod from 2bittoy. Neither the technology itself nor the camera sensor have been altered. It is still the original GameBoy Camera cartridge (MGB-006) - but with a few features to improve the image quality.
+
+The modification is a custom shell for the camera module, which allows the use of CS lenses. The housing was 3D printed and the PCB of the original camera module has been installed into the new shell. I am using a generic Aliexpress 5-50mm zoom lens.
+
+XXXXX Vergleichsbild XXXXX 
+
+The image above shows a comparism between the original unaltered GameBoy Camera and the Camera+ Mod.
 
 ## Gameboy Printer Emulator
 
-Um die aufgenommenen Bilder von der Gameboy Camera auf einen PC zu übertragen, wird der **Arduino Gameboy Printer Emulator (V3)** genutzt. Mit diesem Projekt ist es möglich die Rohdaten des Camera-Moduls (oder anderen Spielen, welche den Gameboy Printer nutzen) seriell zu übertragen und anschließend mit Hilfe des gb-printer-web als Bild darzustellen.
+To transfer the captured images from the GameBoy Camera to a computer, I am using the **Arduino Gameboy Printer Emulator (V3)**. The only two parts needed are an Arduino of some sort and an old GameBoy Link cable.
 
-Um das ganze ein wenig hübscher zu machen, habe ich dem Arduino eine hübsche kleine 3D-gedruckte Hülle verpasst.
+This project makes it possible to transfer raw data from the Camera module (or other games compatible with the Game Boy Printer) via a serial connection and display it as an image using gb-printer-web.
 
-## Fotogalerie
+XXXXX Bild Bau und fertiges Modul XXXXX 
 
-## Kostenübersicht
+I gave my Arduino a nice little 3D-printed cover to make the whole thing a little prettier.
 
-| Part   | Kosten     | Info |
+
+## Gallery
+
+## Expenses
+
+| Part   | Price     | Info |
 | --------  | -------- | ------- |
 | FBPGBC Kit | 80€ | XXX |
 | FBPGBC Buttons | 1,20€ | XXX |
@@ -45,4 +58,4 @@ Um das ganze ein wenig hübscher zu machen, habe ich dem Arduino eine hübsche k
 | 5-50mm CS Objektiv | 14,49€ | XXX |
 | GBC Link Kabel | 2€ | XXX |
 | Arduino Nano Type C | 2€ | XXX |
-| **Gesamt** | **1337€** |
+| **Overall** | **1337€** |
