@@ -19,6 +19,8 @@ XXXXX FPGBA Kit XXXXX
 
 The FPGBC is a great value for money as it is nearly fully-compatible with all original Gameboy and Gameboy Color Games. It comes with an USB-C port to recharge the 1800mAh battery and even has a backlit IPS panel. The assembly requieres no soldering and is easy enough if you have the right tools.
 
+FYI: I wouldn't recommend the funnyplaying membranes/silicon pads as they are pretty stiff. Go with the [AliExpress ones](https://aliexpress.com/item/32821669771.html) instead
+
 ## Gameboy Camera+ Mod
 
 Released in 1998, the GameBoy Camera is a playful accessory for the original Game Boy, functioning as a video game, digital camera, and chiptune audio synthesizer all in one. It uses a roughly 1/4" sensor to capture 128×112 pixel images in four shades of gray (2-bit).
@@ -48,14 +50,15 @@ I gave my Arduino a nice little 3D-printed cover to make the whole thing a littl
 
 | Part   | Price     | Info |
 | --------  | -------- | ------- |
-| FBPGBC Kit | 64,09€ | bought on funnyplaying.com |
-| FBPGBC Buttons | 1,74€ | bought on funnyplaying.com |
-| FBPGBC Membrane | 1,74€ | bought on funnyplaying.com |
-| Gameboy Camera | 32€| bought on Kleinanzeigen.de |
+| FBPGBC Kit | 64,09€ | [funnyplaying.com](https://funnyplaying.com/products/fpgbc-kit) |
+| FBPGBC Buttons | 1,74€ | [funnyplaying.com](https://funnyplaying.com/products/cgb-custom-buttons?pr_prod_strat=jac&pr_rec_id=673b3a785&pr_rec_pid=6580750549053&pr_ref_pid=7147650809917&pr_seq=uniform) |
+| FBPGBC Membrane | 1,74€ | [funnyplaying.com](https://funnyplaying.com/products/gbc-replacement-silicone-pads?variant=39926203121725) |
+| Gameboy Camera | 32€| bought used on Kleinanzeigen.de |
 | Camera+ 3D Models | 12€ | [ko-fi.com model](https://ko-fi.com/s/9457d1cc6e) |
-| PLA Filament | 10€ | generic PLA filament |
-| Adapter C-CS Mount | 2€ | Aliexpress link |
-| 5-50mm CS Objektiv | 14,49€ | Aliexpress link |
-| GBC Link Kabel | 2€ | Aliexpress link |
-| Arduino Nano Type C | 2€ | Aliexpress link |
-| **Overall** | **1337€** |
+| Adapter C-CS Mount | 1,69€ | [AliExpress](https://aliexpress.com/item/1005006762731191.html) |
+| 5-50mm CS Objektiv | 14,49€ | [AliExpress](https://aliexpress.com/item/1005004478612989.html) |
+| GBC Link Kabel | 1,89€ | [AliExpress](https://aliexpress.com/item/1005006341381073.html) |
+| Arduino Nano Type C | 2,06€ | [AliExpress](https://aliexpress.com/item/1005005128673508.html) |
+| **Overall** | **131,70 €*** | 
+
+*tools and 3D-filament excluded
