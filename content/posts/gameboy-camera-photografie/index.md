@@ -1,0 +1,61 @@
+---
+title: "GameBoy Color Camera Photografie"
+description: "Information on Gameboy (Color) photography. Details, Technology, Transfer, Tools and Conversion"
+date: 2024-11-04T06:36:39+09:00
+draft: true
+categories: [Technology, Retro]
+tags: [foto, photografie, gameboy, retro]
+---
+
+A short summary of all the tools, software and features used to create photos with an enhanced GameBoy Camera for the instragram channel gameboycameradresden.
+
+## Gameboy Color - FPGBC
+
+The [Funnyplaying FPGBC](https://funnyplaying.com/products/fpgbc-kit) forms the heart of the entire setup. This is a new version of the Gameboy Color on an FPGA basis. It is therefore real hardware simulation and not just an emulation.
+
+The device can be bought as a DIY kit or as a ready-made console. I opted for the kit so that I could choose the housing, button and membrane color myself.
+
+XXXXX FPGBA Kit XXXXX
+
+The FPGBC is a great value for money as it is nearly fully-compatible with all original Gameboy and Gameboy Color Games. It comes with an USB-C port to recharge the 1800mAh battery and even has a backlit IPS panel. The assembly requieres no soldering and is easy enough if you have the right tools.
+
+## Gameboy Camera+ Mod
+
+Released in 1998, the GameBoy Camera is a playful accessory for the original Game Boy, functioning as a video game, digital camera, and chiptune audio synthesizer all in one. It uses a roughly 1/4" sensor to capture 128×112 pixel images in four shades of gray (2-bit).
+
+The original GameBoy Camera has been slightly enhanced with the help of the [Camera+ mod from 2bittoy](https://2bittoy.carrd.co/). Neither the technology itself nor the camera sensor have been altered. It is still the original GameBoy Camera cartridge (MGB-006) - but with a few features to improve the image quality.
+
+The modification is a custom shell for the camera module, which allows the use of CS lenses. The housing was 3D printed and the PCB of the original camera module has been installed into the new shell. I am using a generic Aliexpress 5-50mm zoom lens.
+
+XXXXX Vergleichsbild XXXXX 
+
+The image above shows a comparism between the original unaltered GameBoy Camera and the Camera+ Mod.
+
+## Gameboy Printer Emulator
+
+To transfer the captured images from the GameBoy Camera to a computer, I am using the [Arduino Gameboy Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) by [Brian Khuu](https://briankhuu.com/). The only two parts needed are an Arduino of sorts and an old GameBoy Link cable.
+
+This project makes it possible to transfer raw data from the Camera module (or other games compatible with the GameBoy Printer) via a serial connection and convert it to a real image using javascript.
+
+XXXXX Bild Bau und fertiges Modul XXXXX 
+
+I gave my Arduino a nice little 3D-printed cover to make the whole thing a little prettier.
+
+
+## Gallery
+
+## Expenses
+
+| Part   | Price     | Info |
+| --------  | -------- | ------- |
+| FBPGBC Kit | 64,09€ | bought on funnyplaying.com |
+| FBPGBC Buttons | 1,74€ | bought on funnyplaying.com |
+| FBPGBC Membrane | 1,74€ | bought on funnyplaying.com |
+| Gameboy Camera | 32€| bought on Kleinanzeigen.de |
+| Camera+ 3D Models | 12€ | [ko-fi.com model](https://ko-fi.com/s/9457d1cc6e) |
+| PLA Filament | 10€ | generic PLA filament |
+| Adapter C-CS Mount | 2€ | Aliexpress link |
+| 5-50mm CS Objektiv | 14,49€ | Aliexpress link |
+| GBC Link Kabel | 2€ | Aliexpress link |
+| Arduino Nano Type C | 2€ | Aliexpress link |
+| **Overall** | **1337€** |
