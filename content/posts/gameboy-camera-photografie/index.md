@@ -15,7 +15,7 @@ The [Funnyplaying FPGBC](https://funnyplaying.com/products/fpgbc-kit) forms the 
 
 The device can be bought as a DIY kit or as a ready-made console. I opted for the kit so that I could choose the housing, button and membrane color myself.
 
-XXXXX FPGBA Kit XXXXX
+{{< gallery match="pics/fpgbc*.jpg" sortOrder="desc" rowHeight="150" margins="5" thumbnailResizeOptions="600x600 q90 Lanczos" showExif=false previewType="blur" embedPreview=true loadJQuery=true >}}
 
 The FPGBC is a great value for money as it is nearly fully-compatible with all original Gameboy and Gameboy Color Games. It comes with an USB-C port to recharge the 1800mAh battery and even has a backlit IPS panel. The assembly requieres no soldering and is easy enough if you have the right tools.
 
@@ -26,6 +26,9 @@ FYI: I wouldn't recommend the funnyplaying membranes/silicon pads as they are pr
 Released in 1998, the GameBoy Camera is a playful accessory for the original Game Boy, functioning as a video game, digital camera, and chiptune audio synthesizer all in one. It uses a roughly 1/4" sensor to capture 128×112 pixel images in four shades of gray (2-bit).
 
 The original GameBoy Camera has been slightly enhanced with the help of the [Camera+ mod from 2bittoy](https://2bittoy.carrd.co/). Neither the technology itself nor the camera sensor have been altered. It is still the original GameBoy Camera cartridge (MGB-006) - but with a few features to improve the image quality.
+
+XXXXX Alle Teile XXXXX 
+
 
 The modification is a custom shell for the camera module, which allows the use of CS lenses. The housing was 3D printed and the PCB of the original camera module has been installed into the new shell. I am using a generic Aliexpress 5-50mm zoom lens.
 
@@ -41,7 +44,7 @@ This project makes it possible to transfer raw data from the Camera module (or o
 
 XXXXX Bild Bau und fertiges Modul XXXXX 
 
-I gave my Arduino a nice little 3D-printed cover to make the whole thing a little prettier.
+I gave my Arduino a nice [little 3D-printed shell](https://www.thingiverse.com/thing:6824223) to make the whole thing a little prettier.
 
 
 ## Gallery
