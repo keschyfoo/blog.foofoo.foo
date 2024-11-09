@@ -15,3 +15,4 @@ I have a passion for:
 * 😺 cat content
 * 🖼 funny and unfunny memes
 
+If you want to contact me for some reason you can do so via mail at: ```kevin<at>foofoo.foo```
