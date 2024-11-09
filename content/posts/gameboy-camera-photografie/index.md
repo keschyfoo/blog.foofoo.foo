@@ -27,8 +27,7 @@ Released in 1998, the GameBoy Camera is a playful accessory for the original Gam
 
 The original GameBoy Camera has been slightly enhanced with the help of the [Camera+ mod from 2bittoy](https://2bittoy.carrd.co/). Neither the technology itself nor the camera sensor have been altered. It is still the original GameBoy Camera cartridge (MGB-006) - but with a few features to improve the image quality.
 
-XXXXX Alle Teile XXXXX 
-
+{{< gallery match="pics/cameraplusbuild*.jpg" sortOrder="asc" rowHeight="110" margins="5" thumbnailResizeOptions="600x600 q90 Lanczos" showExif=false previewType="blur" embedPreview=true loadJQuery=true >}}
 
 The modification is a custom shell for the camera module, which allows the use of CS lenses. The housing was 3D printed and the PCB of the original camera module has been installed into the new shell. I am using a generic Aliexpress 5-50mm zoom lens.
 
@@ -42,7 +41,7 @@ To transfer the captured images from the GameBoy Camera to a computer, I am usin
 
 This project makes it possible to transfer raw data from the Camera module (or other games compatible with the GameBoy Printer) via a serial connection and convert it to a real image using javascript.
 
-XXXXX Bild Bau und fertiges Modul XXXXX 
+{{< gallery match="pics/gbprinteremu*.jpg" sortOrder="asc" rowHeight="150" margins="5" thumbnailResizeOptions="600x600 q90 Lanczos" showExif=false previewType="blur" embedPreview=true loadJQuery=true >}}
 
 I gave my Arduino a nice [little 3D-printed shell](https://www.thingiverse.com/thing:6824223) to make the whole thing a little prettier.
 
