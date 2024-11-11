@@ -31,7 +31,7 @@ The original GameBoy Camera has been slightly enhanced with the help of the [Cam
 
 The modification is a custom shell for the camera module, which allows the use of CS lenses. The housing was 3D printed and the PCB of the original camera module has been installed into the new shell. I am using a generic Aliexpress 5-50mm zoom lens.
 
-XXXXX Vergleichsbild XXXXX 
+![CameraPlus Mod comparism](pics//gbcam-comparism.png)
 
 The image above shows a comparism between the original unaltered GameBoy Camera and the Camera+ Mod.
 
