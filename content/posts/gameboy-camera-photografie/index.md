@@ -1,13 +1,13 @@
 ---
-title: "GameBoy Color Camera Photografie"
+title: "GameBoy Camera Photografie & Modding"
 description: "Information on Gameboy (Color) photography. Details, Technology, Transfer, Tools and Conversion"
 date: 2024-11-04T06:36:39+09:00
 draft: true
 categories: [Technology, Retro]
-tags: [foto, photografie, gameboy, retro]
+tags: [foto, photografie, gameboy, retro, fpgbc]
 ---
 
-A short summary of all the tools, software and features used to create photos with an enhanced GameBoy Camera for the instragram channel gameboycameradresden.
+A short summary of all the tools, software and features used to create photos with an enhanced GameBoy Camera for the instagram channel gameboycameradresden.
 
 ## Gameboy Color - FPGBC
 
@@ -47,6 +47,12 @@ I gave my Arduino a nice [little 3D-printed shell](https://www.thingiverse.com/t
 
 
 ## Gallery
+
+The images were taken with the Camera+ mod and exported using the [Game Boy Printer Web](https://herrzatacke.github.io/gb-printer-web/#) by [Andreas Hahn](https://github.com/HerrZatacke).
+
+{{< gallery match="gallery/gbcgallery*.png" sortOrder="asc" rowHeight="110" margins="5" thumbnailResizeOptions="600x600 q90 Lanczos" showExif=false previewType="blur" embedPreview=true loadJQuery=true >}}
+
+All images were upscaled with a factor of 4. The *Game Boy Color Splash Left+A* color filter has been used for all images in the gallery above.
 
 ## Expenses
 
