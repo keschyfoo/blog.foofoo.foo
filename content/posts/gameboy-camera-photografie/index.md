@@ -1,6 +1,6 @@
 ---
 title: "GameBoy Camera Photografie & Modding"
-description: "Information on Gameboy (Color) photography. Details, Technology, Transfer, Tools and Conversion"
+description: "Information on Gameboy (Color) photography. Details, Technology, Transfer, Converting and useful Tools"
 date: 2024-11-04T06:36:39+09:00
 draft: false
 categories: [Technology, Retro]
@@ -39,7 +39,7 @@ The image above shows a comparism between the original unaltered GameBoy Camera 
 
 To transfer the captured images from the GameBoy Camera to a computer, I am using the [Arduino Gameboy Printer Emulator](https://github.com/mofosyne/arduino-gameboy-printer-emulator) by [Brian Khuu](https://briankhuu.com/). The only two parts needed are an Arduino of sorts and an old GameBoy Link cable.
 
-This project makes it possible to transfer raw data from the Camera module (or other games compatible with the GameBoy Printer) via a serial connection and convert it to a real image using javascript.
+This project makes it possible to transfer raw data from the Camera module (or other games compatible with the GameBoy Printer) via a serial connection and convert it to a real image using a javascript online tool (see Gallery section for more Info).
 
 {{< gallery match="pics/gbprinteremu*.jpg" sortOrder="asc" rowHeight="150" margins="5" thumbnailResizeOptions="600x600 q90 Lanczos" showExif=false previewType="blur" embedPreview=true loadJQuery=true >}}
 
