@@ -2,12 +2,12 @@
 title: "GameBoy Camera Photografie & Modding"
 description: "Information on Gameboy (Color) photography. Details, Technology, Transfer, Tools and Conversion"
 date: 2024-11-04T06:36:39+09:00
-draft: true
+draft: false
 categories: [Technology, Retro]
 tags: [foto, photografie, gameboy, retro, fpgbc]
 ---
 
-A short summary of all the tools, software and features used to create photos with an enhanced GameBoy Camera for the instagram channel gameboycameradresden.
+A short summary of all the tools, software and features used to create photos with an enhanced GameBoy Camera for the instagram channel [gbcamdresden](https://www.instagram.com/gbcamdresden).
 
 ## Gameboy Color - FPGBC
 
