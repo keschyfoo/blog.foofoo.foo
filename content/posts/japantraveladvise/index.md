@@ -7,4 +7,4 @@ toc: false
 
 Präsentation zum Reisebericht vom 11.04.2025
 
-![DOWNLOAD HIER](./japaninfos.pdf)
+[🌐 DOWNLOAD HIER](./japaninfos.pdf)
