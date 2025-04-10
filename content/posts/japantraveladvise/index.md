@@ -1,6 +1,6 @@
 ---
 title: "Japan - Reiseinfos, Planung, Hinweise"
-date: 2025-04-10T10:00:00+02:00
+date: 2025-04-09T10:00:00+02:00
 draft: false
 toc: false
 ---
