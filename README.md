@@ -1,17 +1,23 @@
-[![Build Status](http://drone.fritz.box/api/badges/Keschy/blog_foofoo.foo/status.svg)](http://drone.fritz.box/Keschy/blog_foofoo.foo)
-
 # foofoo.foo Blog
-Deployment for foofoo.foo
 
-# Build and Deploy
-Just commit and push your changes. DroneCI will do the Rest
+Source of the blog at **https://blog.foofoo.foo** (Hugo, theme `hugo-blog-awesome`).
 
-The Rest:
+## Build and deploy
 
-* launch Hugo and build the public website
-* copy the files to the webserver
+Commit and push to `master`. The GitHub Actions workflow
+[`.github/workflows/hugo.yml`](.github/workflows/hugo.yml) then:
 
-The ssh private key is stored in the drone secrets.
+* installs Hugo extended 0.134.3
+* builds the site (`hugo --gc --minify`)
+* deploys it to GitHub Pages (custom domain `blog.foofoo.foo`)
 
-# Local Testing
-Use ```devstart.sh``` to start the test-environment in WSL2. Otherwise just use ```hugo server```
+Progress and logs: the **Actions** tab of this repository.
+
+## Local testing
+
+```bash
+git submodule update --init --recursive
+hugo server -D
+```
+
+Or use `devstart.sh` (Docker, e.g. in WSL2).

@@ -1,5 +1,5 @@
 title = "foofoo.foo"
-baseURL = 'https://foofoo.foo/'
+baseURL = 'https://blog.foofoo.foo/'
 
 # This is what goes in <html lang="">
 languageCode = 'en-us'
